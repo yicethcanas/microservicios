@@ -1,0 +1,18 @@
+services:
+  patient-service:
+    build:
+      context: ./patient-service
+    container_name: patient-service
+    ports:
+      - "8081:8081"
+
+  clinical-case-service:
+    build:
+      context: ./clinical-case-service
+    container_name: clinical-case-service
+    ports:
+      - "8082:8082"
+    environment:
+      PATIENT_SERVICE_BASE_URL: http://patient-service:8081
+    depends_on:
+      - patient-service
