@@ -1,5 +1,5 @@
 # Sistema de Gestion de Casos Clinicos
-
+# YICETH CAÑAS - VICTOR BRACAMONTE
 Proyecto pequeño basado en dos microservicios independientes con comunicacion REST y evidencia de comportamiento orientado a eventos.
 
 ## Microservicios
